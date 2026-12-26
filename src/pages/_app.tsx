@@ -1,4 +1,4 @@
-import { type AppType } from "next/dist/shared/lib/utils";
+import { type AppType } from "next/app";
 import { Inter } from "next/font/google";
 import NextNProgress from "nextjs-progressbar";
 import { useEffect, useState } from "react";
